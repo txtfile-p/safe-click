@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "141647523607",
+    "project_id": "safeclick-4d199",
+    "storage_bucket": "safeclick-4d199.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:141647523607:android:8bd8882535823d6f94d152",
+        "android_client_info": {
+          "package_name": "com.safeclick.safeclick"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAsxx33Nqfnqeu9koeYgHRCiVJ1NMg05JM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
